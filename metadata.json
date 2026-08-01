@@ -1,0 +1,6 @@
+{
+  "name": "AYP - Automating Your Process",
+  "description": "Modern B2B business solutions landing page for AYP (Automating Your Process), featuring smart customer acquisition, automated conversations, and operational workflow efficiency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
